@@ -1,4 +1,10 @@
-# aliucord-plugins
+[![](https://shields.kaki87.net/badge/github.com-main-blue?style=flat&logo=github)](https://github.com/VibedByKaKi/aliucord-plugins)
+[![](https://shields.kaki87.net/github/stars/VibedByKaKi/aliucord-plugins)](https://github.com/VibedByKaKi/aliucord-plugins)
+
+[![](https://shields.kaki87.net/badge/git.kaki87.net-mirror-green?style=flat&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/aliucord-plugins)
+[![](https://shields.kaki87.net/gitea/stars/VibedByKaKi/aliucord-plugins?gitea_url=https%3A%2F%2Fgit.kaki87.net&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/aliucord-plugins)
+
+# VibedByKaKi/aliucord-plugins
 
 Plugins and notes for [Aliucord](https://github.com/Aliucord/Aliucord), the legacy Android Discord client mod.
 
